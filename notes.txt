@@ -1,1 +1,2 @@
 Hello GSoC 2027
+Day 1 Practice
